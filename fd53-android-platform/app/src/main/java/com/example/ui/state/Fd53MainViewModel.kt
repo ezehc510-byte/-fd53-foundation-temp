@@ -18,6 +18,7 @@ import com.example.data.security.SecureTokenStorage
 import com.example.diagnostics.*
 import com.example.model.AttachedFileUi
 import com.example.model.ChatMessageUi
+import com.example.routing.Fd53IntentRouteResult
 import com.squareup.moshi.Moshi
 import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
 import kotlinx.coroutines.delay
@@ -195,7 +196,9 @@ data class Fd53UiState(
     val assistantReplyPreview: String? = null,
     // FD53 AI Core Engine & Telemetry
     val aiCoreStatus: AiCoreStatusResponse? = null,
-    val lastDetectedIntent: AiCoreIntentResponse? = null,
+        val lastDetectedIntent: AiCoreIntentResponse? = null
+    val lastRoutedIntent: Fd53IntentRouteResult? = null
+,
     val lastBackendIntentLabel: String? = null,
     val isDetectingIntent: Boolean = false,
     val recentApiMetrics: List<ApiRequestTelemetryDto> = emptyList(),
