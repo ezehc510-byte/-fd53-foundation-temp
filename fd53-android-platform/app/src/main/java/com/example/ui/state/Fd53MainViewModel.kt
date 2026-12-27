@@ -196,9 +196,8 @@ data class Fd53UiState(
     val assistantReplyPreview: String? = null,
     // FD53 AI Core Engine & Telemetry
     val aiCoreStatus: AiCoreStatusResponse? = null,
-        val lastDetectedIntent: AiCoreIntentResponse? = null
-    val lastRoutedIntent: Fd53IntentRouteResult? = null
-,
+    val lastDetectedIntent: AiCoreIntentResponse? = null,
+    val lastRoutedIntent: Fd53IntentRouteResult? = null,
     val lastBackendIntentLabel: String? = null,
     val isDetectingIntent: Boolean = false,
     val recentApiMetrics: List<ApiRequestTelemetryDto> = emptyList(),
